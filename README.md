@@ -14,7 +14,7 @@ omarchy theme install https://github.com/leoreinaux/omarchy-recife-theme
 
 1. `1-olinda-recife-mirante.jpg` — Olinda colonial terracotta roofs overlooking the turquoise bay and Recife skyline (`5000×3333`, default)
 2. `2-marco-zero-porto-digital.jpg` — Aerial view of Marco Zero square and Porto Digital / Recife Antigo (`4000×2667`)
-3. `3-capibaribe-night.jpg` — Golden night reflections on the Capibaribe River and historic bridges (`4000×2400`)
-4. `4-boa-viagem.jpg` — Boa Viagem beach boardwalk, palms, and skyline (`3872×2592`)
+3. `3-rua-do-bom-jesus.jpg` — Rua do Bom Jesus in Recife Antigo after rain (`4961×3508`)
+4. `4-teatro-santa-isabel.jpg` — Aerial view of Teatro de Santa Isabel, Capibaribe River, and Rua da Aurora (`4000×2250`)
 
 All wallpapers sourced from Wikimedia Commons under open licenses.
