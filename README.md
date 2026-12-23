@@ -1,5 +1,7 @@
 # Recife · Omarchy 4
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/recife)
+
 A dark theme for Omarchy inspired by Recife and Olinda, Pernambuco: Atlantic slate-blue surfaces, colonial terracotta and reef turquoise.
 
 [![Recife wallpaper: Rua do Bom Jesus](docs/previews/1-rua-do-bom-jesus.jpg)](backgrounds/1-rua-do-bom-jesus.jpg)
